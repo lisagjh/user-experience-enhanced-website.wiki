@@ -1,6 +1,8 @@
 # TuMi Mundo: user-experience-enhanced-website wiki!
 
-#### Doel:
+### Focus: performance en client-side scripting
+
+### Doel:
 
 Je leert hoe je een interactieve website kan ontwerpen en maken die je met client-side scripting kan verrijken.
 
