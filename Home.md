@@ -7,6 +7,15 @@ Je leert hoe je een interactieve website kan ontwerpen en maken die je met clien
 Met Progressive Enhancement kun je er voor zorgen dat een website het altijd doet. Eerst bouw je de Core Functionality in HTML, zo nodig met server-side rendering. De content layer. Zodat je website het in de meest eenvoudige vorm goed doet. Daarna voeg je CSS toe voor de Presentation Layer. Tot slot voeg je extra enhancements toe om de User Experience te verbeteren.
 
 
+### Sprintplanning
+1. Lees de instructies van deze leertaak zorgvuldig door
+2. Bekijk de verschillende fases van de DLC en wat je per fase gaat doen
+3. Bekijk de [planning van sprint 10](https://programma.fdnd.nl/data-driven-web/user-experience) en wat je per week gaat doen
+4. Bespreek met het projectteam wat je aan werk verwacht en maak aantekeningen. (wat komt je bekend voor, wat heb je al vaker gedaan of wat lijkt je lastig)
+5. Bedenk en schets met je projectteam hoe je User Generated Content client-side kan posten met een fetch. 
+
+
+
 ## DOD
 
 - [ ] Je website is online gepubliceerd
