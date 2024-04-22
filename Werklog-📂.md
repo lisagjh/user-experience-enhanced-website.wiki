@@ -19,7 +19,7 @@ Ook is het nu mogelijk om een playlist te unliken nadat je hem geliked heb.
 
 #### [delivery optimizations](https://www.smashingmagazine.com/2021/01/front-end-performance-2021-free-pdf-checklist/#delivery-optimizations)
 
-- [ ] 46. lady load expensive components?
+- [x] 46. lady load expensive components?
 --  lazy load all expensive components, such as heavy JS, videos, iframes, widgets, images
 - [ ] 60. do you prevent layout shifts and repaints?
 
