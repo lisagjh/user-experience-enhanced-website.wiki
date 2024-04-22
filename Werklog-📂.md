@@ -14,8 +14,11 @@ Ook is het nu mogelijk om een playlist te unliken nadat je hem geliked heb.
 #### [asset optimization](https://www.smashingmagazine.com/2021/01/front-end-performance-2021-free-pdf-checklist/#assets-optimizations)
 
 21. do we use adaptive media loading and client hints? [srcset](https://developer.mozilla.org/en-US/docs/Learn/HTML/Multimedia_and_embedding/Responsive_images), sizes, [picture](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/picture)
-23. do we use webp?
-24. do we use AVIF?
+23. do we use [webp](https://developers.google.com/speed/webp)?
+24. do we use [AVIF](https://web.dev/learn/images/avif)?
+
+#### [delivery optimizations](https://www.smashingmagazine.com/2021/01/front-end-performance-2021-free-pdf-checklist/#delivery-optimizations)
+
 46. lady load expensive components?
 --  lazy load all expensive components, such as heavy JS, videos, iframes, widgets, images
 60. do you prevent layout shifts and repaints?
