@@ -1,6 +1,6 @@
 # TuMi Mundo: user-experience-enhanced-website wiki!
 
-_## Focus: performance en client-side scripting_
+#### _Focus: performance en client-side scripting_
 
 #### Doel:
 
