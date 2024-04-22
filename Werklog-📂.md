@@ -23,5 +23,3 @@ Ook is het nu mogelijk om een playlist te unliken nadat je hem geliked heb.
 --  lazy load all expensive components, such as heavy JS, videos, iframes, widgets, images
 60. do you prevent layout shifts and repaints?
 
-
-ik wil 
