@@ -17,7 +17,7 @@ Ook is het nu mogelijk om een playlist te unliken nadat je hem geliked heb.
 23. do we use webp?
 24. do we use AVIF?
 46. lady load expensive components?
-  * lazy load all expensive components, such as heavy JS, videos, iframes, widgets, images
+--  lazy load all expensive components, such as heavy JS, videos, iframes, widgets, images
 60. do you prevent layout shifts and repaints?
 
 
