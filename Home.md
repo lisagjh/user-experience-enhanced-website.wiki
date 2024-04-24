@@ -9,6 +9,7 @@ Je leert hoe je een interactieve website kan ontwerpen en maken die je met clien
 Met Progressive Enhancement kun je er voor zorgen dat een website het altijd doet. Eerst bouw je de Core Functionality in HTML, zo nodig met server-side rendering. De content layer. Zodat je website het in de meest eenvoudige vorm goed doet. Daarna voeg je CSS toe voor de Presentation Layer. Tot slot voeg je extra enhancements toe om de User Experience te verbeteren.
 
 
+
 ### Planning
 
 Week 1:
