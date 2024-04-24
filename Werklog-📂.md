@@ -23,3 +23,8 @@ Ook is het nu mogelijk om een playlist te unliken nadat je hem geliked heb.
 --  lazy load all expensive components, such as heavy JS, videos, iframes, widgets, images
 - [ ] 60. do you prevent layout shifts and repaints?
 
+
+### woensdag - [performance audit](https://github.com/lisagjh/user-experience-enhanced-website/wiki/5.-Testen-%F0%9F%A7%AA#2404---performance-audit)
+
+
+vandaag een performance audit gedaan, en de ```<img>``` tags vervangen door ```<picture>``` tags met srcsets.
