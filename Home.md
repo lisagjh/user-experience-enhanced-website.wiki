@@ -18,8 +18,8 @@ Week 1:
 * 2.4.2
 
 Week 2: 
-- [ ]
-- [ ]
+- [ ] 2.4.3 - code review
+- [ ] we love web!
 
 Week 3:
 - [ ] woensdag: retrospect
