@@ -13,10 +13,10 @@ Met Progressive Enhancement kun je er voor zorgen dat een website het altijd doe
 ### Planning
 
 Week 1:
-- [ ] vrijdag: 
-* 2.1.2
-* 2.1.3
-* 2.4.2
+vrijdag: 
+- [ ] 2.1.2
+- [ ] 2.1.3
+- [ ] 2.4.2
 
 Week 2: 
 - [ ] 2.4.3 - code review
