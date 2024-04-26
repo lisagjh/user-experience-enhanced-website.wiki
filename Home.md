@@ -23,8 +23,8 @@ Week 2:
 - [ ] we love web!
 
 Week 3:
+- [ ] dinsdag: sprint review met TM @ SAR ??:?? 
 - [ ] woensdag: retrospect
-- [ ] woensdag: sprint review met TM @ SAR ??:?? 
 
 
 
