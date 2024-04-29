@@ -29,7 +29,9 @@ Ook is het nu mogelijk om een playlist te unliken nadat je hem geliked heb.
 
 vandaag een performance audit gedaan, en de ```<img>``` tags vervangen door ```<picture>``` tags met srcsets.
 
-## 29.04 - fetch B)
+## week 2.5 
+
+### 29.04 - fetch B)
 
 ik heb [Krijns voorbeeldcode](https://github.com/krijnhoetmer/server-side-rendering-server-side-website/blob/main/public/pizzaria.js) gebruikt om de fetch werkend te krijgen. Ik heb hier een paar kleine aanpassingen gemaakt zodat het werkt. Ik snap nog niet helemaal hoe dit nou werkt en waarom het werkt, maar de comments die erbij staan helpen wel.
 
