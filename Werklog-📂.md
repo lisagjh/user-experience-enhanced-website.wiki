@@ -65,3 +65,7 @@ Enige issue waar ik nu tegen aan loop is dat het soort van 2x over elkaar heen g
 
 <img width="550" alt="Scherm­afbeelding 2024-04-29 om 16 40 45" src="https://github.com/lisagjh/user-experience-enhanced-website/assets/131701505/281e5fd3-4180-4206-a6f0-531ed1dc48de">
 
+
+#### geeeen idee
+
+geeen enkel idee waar het door komt, heb verschillende dingen geprobeerd maar het werkt niet :(
