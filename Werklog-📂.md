@@ -49,13 +49,11 @@ de functie:
    
   * `fetch(this.action` - hierdoor word een client-side fetch request gedaan naar de server mbv `action` attribuut van het formulier als URL 
    
-     * `method: this.method`: This specifies the HTTP method to be used for the request (e.g., POST, GET).
-     * `body: new URLSearchParams(data)`: This specifies the data to be sent with the request. The form data (including the additional property added earlier) is converted to URL-encoded form data using the `URLSearchParams` constructor.
+     * `method: this.method` - Dit specificeert de HTTP-methode die moet worden gebruikt voor het verzoek
+     * `body: new URLSearchParams(data)` - specificeert de gegevens die met het verzoek moeten worden verzonden. De formuliergegevens (inclusief de toegevoegde extra eigenschap) worden omgezet naar URL-gecodeerde formuliergegevens met behulp van de constructor URLSearchParams.
      
-  * `.then(function(response) { ... })`: This handles the response from the server. It receives a response object and returns a Promise that resolves to the response's text content.
+  * `.then(function(responseHTML) { ... })` - dit ontvangt de html inhoud van de respons en gebruikt dit om de DOM bij te werken, nu vervangt het de inhoud van het element .favs-list met wat het ontvangt
    
-  * `.then(function(responseHTML) { ... })`: This receives the HTML content of the response and updates the DOM with it. In this case, it replaces the content of the element with the ID `winkelmandje-samenvatting` with the received HTML.
-   
-  * Finally, `event.preventDefault()`: This prevents the default form submission behavior, which would cause the browser to navigate to a new page or reload the current one. Instead, the form data is submitted asynchronously via JavaScript, allowing for more dynamic interactions without page refreshes.
+  * `event.preventDefault()` - dit voorkomt het het standaardgedrag van een form, dus het refreshen of herleiden naar een andere pagina word tegen gehouden. In plaats daarvan wordt de formuliergegevens asynchroon via JavaScript verzonden, waardoor meer dynamische interacties mogelijk zijn zonder paginaverversingen.
 
-Overall, this code listens for form submissions, enhances the form data by adding an extra property, sends the form data asynchronously to the server using the fetch API, and updates the DOM with the response from the server, all without causing a page refresh.
+    * "Asynchroon via JavaScript verzenden" betekent dat het formulier wordt verwerkt en verzonden naar de server zonder dat de hele webpagina opnieuw geladen hoeft te worden. In plaats daarvan gebeurt dit op de achtergrond, zonder onderbreking van wat de gebruiker op dat moment op de pagina aan het doen is
