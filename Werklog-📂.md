@@ -57,3 +57,9 @@ de functie:
   * `event.preventDefault()` - dit voorkomt het het standaardgedrag van een form, dus het refreshen of herleiden naar een andere pagina word tegen gehouden. In plaats daarvan wordt de formuliergegevens asynchroon via JavaScript verzonden, waardoor meer dynamische interacties mogelijk zijn zonder paginaverversingen.
 
     * "Asynchroon via JavaScript verzenden" betekent dat het formulier wordt verwerkt en verzonden naar de server zonder dat de hele webpagina opnieuw geladen hoeft te worden. In plaats daarvan gebeurt dit op de achtergrond, zonder onderbreking van wat de gebruiker op dat moment op de pagina aan het doen is
+
+
+Enige issue waar ik nu tegen aan loop is dat het soort van 2x over elkaar heen gerenderd word ofzo? 
+
+<img width="550" alt="Scherm­afbeelding 2024-04-29 om 16 40 45" src="https://github.com/lisagjh/user-experience-enhanced-website/assets/131701505/281e5fd3-4180-4206-a6f0-531ed1dc48de">
+
